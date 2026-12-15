@@ -2,10 +2,9 @@
 
 **Edge-Native 4D Digital Twin for Resilient Pit-to-Siding Heavy Mineral Logistics**
 
-![Live Demo](https://img.shields.io/badge/Live%20Demo-add%20your%20GitHub%20Pages%20URL-0a8a5f?style=for-the-badge)
-![Video Walkthrough](https://img.shields.io/badge/Video-add%20your%20demo%20link-c4372a?style=for-the-badge)
-![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-![Build](https://img.shields.io/badge/Build-zero--build%20static%20site-555?style=for-the-badge)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Website-0a8a5f?style=for-the-badge)](https://geotwin-logix.vercel.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ashutosh7706-black?style=for-the-badge&logo=github)](https://github.com/Ashutosh7706)
 
 > **Thesis:** open-cast mines lose money in three places: where connectivity dies (deep pit), where trucks bunch (shovels), and where the clock bills you (railway siding). GeoTwin-Logix keeps the twin alive at the edge when the cloud is unreachable, re-plans dispatch against live queues, and closes the loop to the rake ETA so the siding is pre-loaded before the train arrives.
 
