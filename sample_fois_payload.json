@@ -1,0 +1,51 @@
+{
+  "_note": "Mock payload for the GeoTwin-Logix simulation. Schema is illustrative and is not the official ULIP or FOIS API.",
+  "source": "ULIP/FOIS (mock)",
+  "endpoint": "GET /ulip/fois/rake-status",
+  "http_status": 200,
+  "generated_at": "2026-12-15T09:42:00+05:30",
+  "rake": {
+    "rake_id": "RK-1043",
+    "status": "INBOUND",
+    "eta_minutes": 45,
+    "eta_timestamp": "2026-12-15T10:27:00+05:30",
+    "siding": "SIDING-1",
+    "loading_point": "RAPID-LOADING-HOPPER-1",
+    "wagon_count": 30,
+    "wagon_type": "BOXN",
+    "target_load_t": 2000,
+    "commodity": "IRON_ORE",
+    "grade_requirement": {
+      "element": "Fe",
+      "target_pct": 62.0,
+      "tolerance_pct": 0.7,
+      "band_pct": [61.3, 62.7]
+    }
+  },
+  "hopper": {
+    "hopper_id": "RAPID-LOADING-HOPPER-1",
+    "staged_t": 1200,
+    "capacity_t": 2000,
+    "blend_now_pct_fe": 61.9,
+    "sources": [
+      { "stockpile": "HG", "grade_pct_fe": 64.0, "delivered_t": 800 },
+      { "stockpile": "LG", "grade_pct_fe": 58.0, "delivered_t": 400 }
+    ],
+    "target_hg_share": 0.667
+  },
+  "turnaround": {
+    "free_time_minutes": 45,
+    "demurrage_rate_inr_per_hour": 15000,
+    "demurrage_accrued_inr": 0,
+    "state": "WITHIN_FREE_TIME"
+  },
+  "e_rr": {
+    "state": "PENDING",
+    "generated_at": null,
+    "note": "Generated when all 30 wagons are loaded (2,000 t)."
+  },
+  "audit": {
+    "event_hash": "9f31c2a47b10",
+    "prev_hash": "5ad08e11c3f4"
+  }
+}

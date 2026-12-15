@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (not required to run, ignored if you add any)
+node_modules/
+npm-debug.log*
+.npm/
+.env
+.env.*
+
+# Vercel / local deploy state
+.vercel/
+
+# Logs and temp
+*.log
+tmp/
+.cache/
